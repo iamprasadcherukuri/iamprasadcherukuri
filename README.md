@@ -1,32 +1,29 @@
-<h1 align="center">Hi 👋, I'm Cherukuri Durga Prasad</h1>
+# Hi 👋, I'm Cherukuri Durga Prasad
 
-<h3 align="center">
-Database Developer | SQL Server DBA | PostgreSQL
-</h3>
+### Database Developer & DBA | SQL Server | PostgreSQL | MongoDB | MySQL
 
-<p align="center">
-  <a href="https://iamprasad.netlify.app/">Portfolio</a> |
-  <a href="https://linkedin.com/in/prasadcherukuri">LinkedIn</a>
-</p>
+[Portfolio](https://iamprasad.netlify.app/) | [LinkedIn](https://linkedin.com/in/prasadcherukuri)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🏢 Database Developer at Apollo Health & Lifestyle Limited
-- 🗄️ SQL Server Developer & Database Administrator
-- 🐘 PostgreSQL and MongoDB experience
-- 🏥 Healthcare Technology and HIMS
-- ⚡ Database Performance Optimization
+- 🏢 Database Developer at Apollo Health & Lifestyle Limited (AHLL), supporting database systems serving **586 facilities** across hospitals, clinics, and diagnostic centres
+- 🗄️ SQL Server Developer & Database Administrator with 5+ years in healthcare databases
+- 🐘 PostgreSQL, MongoDB, and MySQL — including MongoDB-to-PostgreSQL migration validation and financial transaction reconciliation
+- 🏥 Healthcare Technology: HIMS, EMR, LIMS, Billing, Pharmacy
+- ⚡ Database Performance Optimization with execution plans, indexing, and DMVs
 - 🔄 Data Migration and Reconciliation
-- 📚 Learning Azure SQL and Power BI
+- 📚 Learning Azure SQL administration and Power BI
 
 ## 🛠️ Technical Skills
 
 ### Databases
+
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Database Administration
 
@@ -43,6 +40,7 @@ Database Developer | SQL Server DBA | PostgreSQL
 - Zabbix
 - Applicare
 - SQL Server Management Studio (SSMS)
+- pgAdmin
 
 ### Cloud & Analytics
 
@@ -51,6 +49,8 @@ Database Developer | SQL Server DBA | PostgreSQL
 
 ## 🚀 Projects
 
+- [SQL Server DBA Interview Handbook](https://github.com/iamprasadcherukuri/SQLDBA_Handbook) — core DBA concepts, security, backup & recovery, performance tuning
+- [Portfolio](https://github.com/iamprasadcherukuri/Prasads_portfolio) — personal portfolio site ([live](https://iamprasad.netlify.app/))
 - Photography Studio Management ERP
 - Clinic & Pharmacy Management System
 - Inventory Management System
